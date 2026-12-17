@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "source-shallot-kementan-2017",
+      "title": "Pedoman Budidaya Bawang Merah Menggunakan Benih Biji",
+      "organization": "Direktorat Sayuran dan Tanaman Obat, Kementerian Pertanian",
+      "url": "https://repository.pertanian.go.id/handle/123456789/11584",
+      "publication_date": "2017",
+      "authors": [
+        "Catur Hermanto",
+        "Awang Maharijaya",
+        "Idha Widi Arsanti",
+        "Mardiyah Hayati",
+        "Rini Rosliani",
+        "Ch. Atik Setyawati",
+        "Indra Husni",
+        "Mutiara Sari",
+        "Tria Wibawa",
+        "Bambang Sunarto"
+      ],
+      "scope_note": "Pedoman budidaya bawang merah yang secara khusus berjudul penggunaan benih biji; dipakai sebagai titik awal untuk praktik budidaya, bukan untuk menyamakan sistem benih biji dengan umbi.",
+      "limitations": "Sistem tanam, varietas, dan rekomendasi wilayah harus dicocokkan oleh ahli; metadata saja yang diperiksa.",
+      "evidence_level": "official_government_publication",
+      "record_checked_at": "2026-12-15",
+      "source_status": "metadata_checked_full_text_pending",
+      "last_verified_at": ""
+    }
+  ],
+  "metadata": {
+    "content_status": "draft_for_expert_review",
+    "source_status": "metadata_checked_full_text_pending"
+  }
+}

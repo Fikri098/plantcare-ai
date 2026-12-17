@@ -1,0 +1,65 @@
+{
+  "plant_id": "mango",
+  "module_id": "org.plantcare.mango",
+  "display_name": "Mangga",
+  "scientific_name": "Mangifera indica",
+  "candidate_conditions": [
+    {
+      "id": "mango_anthracnose",
+      "display_name": "Antraknosa",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "mango_powdery_mildew",
+      "display_name": "Embun tepung",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "mango_malformation",
+      "display_name": "Malformasi",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "mango_dieback",
+      "display_name": "Mati pucuk",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "mango_fruit_fly",
+      "display_name": "Lalat buah",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "mango_hopper",
+      "display_name": "Wereng mangga",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "mango_nutrient_screening",
+      "display_name": "Skrining dugaan gangguan hara",
+      "type": "field_screening",
+      "status": "candidate_unverified"
+    }
+  ],
+  "template_version": 1,
+  "diagnosis_status": "model_unavailable",
+  "model_status": "model_unavailable",
+  "dataset_status": "not_available",
+  "supported_features": [
+    "guides"
+  ],
+  "required_guide_categories": [
+    "disease",
+    "nutrition",
+    "dailyCare",
+    "growthRecovery",
+    "prevention"
+  ],
+  "content_status": "draft_for_expert_review"
+}

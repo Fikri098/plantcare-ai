@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "source-cassava-bptp-banten-2022",
+      "title": "Teknologi Budidaya Ubi Kayu (Singkong)",
+      "organization": "BPTP Banten",
+      "url": "https://repository.pertanian.go.id/handle/123456789/15505",
+      "publication_date": "2022-04-05",
+      "authors": [],
+      "scope_note": "Leaflet budidaya ubi kayu di lahan kering, monokultur atau tumpangsari; cakupan metadata menyebut bahan tanam, jarak, pemupukan, pemeliharaan, OPT, dan panen.",
+      "limitations": "Kondisi Banten dan jenis tanah tidak dapat digeneralisasi; angka teknis dan pengendalian OPT belum ditinjau dari naskah lengkap.",
+      "evidence_level": "official_government_publication",
+      "record_checked_at": "2026-12-15",
+      "source_status": "metadata_checked_full_text_pending",
+      "last_verified_at": ""
+    }
+  ],
+  "metadata": {
+    "content_status": "draft_for_expert_review",
+    "source_status": "metadata_checked_full_text_pending"
+  }
+}

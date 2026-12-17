@@ -1,0 +1,154 @@
+{
+  "template_version": 1,
+  "module_schema_version": 1,
+  "model_status": "model_unavailable",
+  "dataset_status": "not_available",
+  "candidate_status": "candidate_unverified",
+  "diagnosis_status": "model_unavailable",
+  "supported_features": [
+    "guides"
+  ],
+  "required_guide_categories": [
+    "disease",
+    "nutrition",
+    "dailyCare",
+    "growthRecovery",
+    "prevention"
+  ],
+  "plants": [
+    {
+      "plant_id": "maize",
+      "module_id": "org.plantcare.maize",
+      "display_name": "Jagung",
+      "scientific_name": "Zea mays",
+      "candidate_conditions": [
+        {"id": "maize_downy_mildew", "display_name": "Bulai", "type": "disease"},
+        {"id": "maize_leaf_blight", "display_name": "Hawar daun", "type": "disease"},
+        {"id": "maize_rust", "display_name": "Karat daun", "type": "disease"},
+        {"id": "maize_stalk_rot", "display_name": "Busuk batang", "type": "disease"},
+        {"id": "maize_fall_armyworm", "display_name": "Ulat grayak", "type": "pest"},
+        {"id": "maize_stem_borer", "display_name": "Penggerek batang", "type": "pest"},
+        {"id": "maize_nutrient_screening", "display_name": "Skrining dugaan gangguan N/K", "type": "field_screening"}
+      ]
+    },
+    {
+      "plant_id": "chili",
+      "module_id": "org.plantcare.chili",
+      "display_name": "Cabai",
+      "scientific_name": "Capsicum spp.",
+      "candidate_conditions": [
+        {"id": "chili_anthracnose", "display_name": "Antraknosa", "type": "disease"},
+        {"id": "chili_bacterial_wilt", "display_name": "Layu bakteri", "type": "disease"},
+        {"id": "chili_leaf_spot", "display_name": "Bercak daun", "type": "disease"},
+        {"id": "chili_yellow_leaf_curl", "display_name": "Virus kuning/keriting", "type": "disease"},
+        {"id": "chili_thrips", "display_name": "Trips", "type": "pest"},
+        {"id": "chili_aphid_whitefly", "display_name": "Kutu daun/kutu kebul", "type": "pest"},
+        {"id": "chili_nutrient_screening", "display_name": "Skrining dugaan gangguan N/K/Ca", "type": "field_screening"}
+      ]
+    },
+    {
+      "plant_id": "tomato",
+      "module_id": "org.plantcare.tomato",
+      "display_name": "Tomat",
+      "scientific_name": "Solanum lycopersicum",
+      "candidate_conditions": [
+        {"id": "tomato_early_late_blight", "display_name": "Hawar awal/lanjut", "type": "disease"},
+        {"id": "tomato_bacterial_wilt", "display_name": "Layu bakteri", "type": "disease"},
+        {"id": "tomato_fusarium_wilt", "display_name": "Layu Fusarium", "type": "disease"},
+        {"id": "tomato_leaf_curl_virus", "display_name": "Virus keriting daun", "type": "disease"},
+        {"id": "tomato_fruit_borer", "display_name": "Ulat buah", "type": "pest"},
+        {"id": "tomato_whitefly", "display_name": "Kutu kebul", "type": "pest"},
+        {"id": "tomato_nutrient_screening", "display_name": "Skrining dugaan gangguan N/K/Ca", "type": "field_screening"}
+      ]
+    },
+    {
+      "plant_id": "shallot",
+      "module_id": "org.plantcare.shallot",
+      "display_name": "Bawang merah",
+      "scientific_name": "Allium cepa var. aggregatum",
+      "candidate_conditions": [
+        {"id": "shallot_purple_blotch", "display_name": "Bercak ungu", "type": "disease"},
+        {"id": "shallot_downy_mildew", "display_name": "Embun bulu", "type": "disease"},
+        {"id": "shallot_basal_rot", "display_name": "Busuk pangkal", "type": "disease"},
+        {"id": "shallot_twister", "display_name": "Mati pucuk/twister", "type": "disease"},
+        {"id": "shallot_thrips", "display_name": "Trips", "type": "pest"},
+        {"id": "shallot_caterpillar", "display_name": "Ulat", "type": "pest"},
+        {"id": "shallot_nutrient_screening", "display_name": "Skrining dugaan gangguan N/K", "type": "field_screening"}
+      ]
+    },
+    {
+      "plant_id": "soybean",
+      "module_id": "org.plantcare.soybean",
+      "display_name": "Kedelai",
+      "scientific_name": "Glycine max",
+      "candidate_conditions": [
+        {"id": "soybean_rust", "display_name": "Karat", "type": "disease"},
+        {"id": "soybean_leaf_spot", "display_name": "Bercak daun", "type": "disease"},
+        {"id": "soybean_bacterial_pustule", "display_name": "Pustul bakteri", "type": "disease"},
+        {"id": "soybean_mosaic", "display_name": "Mosaik", "type": "disease"},
+        {"id": "soybean_pod_borer", "display_name": "Penggerek/pemakan polong", "type": "pest"},
+        {"id": "soybean_stink_bug", "display_name": "Kepik", "type": "pest"},
+        {"id": "soybean_nutrient_screening", "display_name": "Skrining dugaan gangguan hara", "type": "field_screening"}
+      ]
+    },
+    {
+      "plant_id": "potato",
+      "module_id": "org.plantcare.potato",
+      "display_name": "Kentang",
+      "scientific_name": "Solanum tuberosum",
+      "candidate_conditions": [
+        {"id": "potato_late_blight", "display_name": "Hawar daun", "type": "disease"},
+        {"id": "potato_early_blight", "display_name": "Bercak awal", "type": "disease"},
+        {"id": "potato_bacterial_wilt", "display_name": "Layu bakteri", "type": "disease"},
+        {"id": "potato_soft_rot", "display_name": "Busuk lunak", "type": "disease"},
+        {"id": "potato_leaf_virus", "display_name": "Gejala virus daun", "type": "disease"},
+        {"id": "potato_tuber_moth", "display_name": "Ngengat penggerek umbi", "type": "pest"},
+        {"id": "potato_nutrient_screening", "display_name": "Skrining dugaan gangguan hara", "type": "field_screening"}
+      ]
+    },
+    {
+      "plant_id": "cassava",
+      "module_id": "org.plantcare.cassava",
+      "display_name": "Singkong",
+      "scientific_name": "Manihot esculenta",
+      "candidate_conditions": [
+        {"id": "cassava_mosaic", "display_name": "Penyakit mosaik", "type": "disease"},
+        {"id": "cassava_bacterial_blight", "display_name": "Hawar bakteri", "type": "disease"},
+        {"id": "cassava_anthracnose", "display_name": "Antraknosa", "type": "disease"},
+        {"id": "cassava_root_rot", "display_name": "Busuk akar/umbi", "type": "disease"},
+        {"id": "cassava_mealybug", "display_name": "Kutu putih", "type": "pest"},
+        {"id": "cassava_red_mite", "display_name": "Tungau merah", "type": "pest"},
+        {"id": "cassava_nutrient_screening", "display_name": "Skrining dugaan gangguan N/K", "type": "field_screening"}
+      ]
+    },
+    {
+      "plant_id": "banana",
+      "module_id": "org.plantcare.banana",
+      "display_name": "Pisang",
+      "scientific_name": "Musa spp.",
+      "candidate_conditions": [
+        {"id": "banana_sigatoka", "display_name": "Sigatoka", "type": "disease"},
+        {"id": "banana_fusarium_wilt", "display_name": "Layu Fusarium", "type": "disease"},
+        {"id": "banana_bacterial_wilt", "display_name": "Layu bakteri", "type": "disease"},
+        {"id": "banana_bunchy_top", "display_name": "Bunchy top", "type": "disease"},
+        {"id": "banana_weevil", "display_name": "Kumbang penggerek", "type": "pest"},
+        {"id": "banana_nutrient_screening", "display_name": "Skrining dugaan gangguan K/Mg", "type": "field_screening"}
+      ]
+    },
+    {
+      "plant_id": "mango",
+      "module_id": "org.plantcare.mango",
+      "display_name": "Mangga",
+      "scientific_name": "Mangifera indica",
+      "candidate_conditions": [
+        {"id": "mango_anthracnose", "display_name": "Antraknosa", "type": "disease"},
+        {"id": "mango_powdery_mildew", "display_name": "Embun tepung", "type": "disease"},
+        {"id": "mango_malformation", "display_name": "Malformasi", "type": "disease"},
+        {"id": "mango_dieback", "display_name": "Mati pucuk", "type": "disease"},
+        {"id": "mango_fruit_fly", "display_name": "Lalat buah", "type": "pest"},
+        {"id": "mango_hopper", "display_name": "Wereng mangga", "type": "pest"},
+        {"id": "mango_nutrient_screening", "display_name": "Skrining dugaan gangguan hara", "type": "field_screening"}
+      ]
+    }
+  ]
+}

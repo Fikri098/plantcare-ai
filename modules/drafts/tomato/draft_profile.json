@@ -1,0 +1,65 @@
+{
+  "plant_id": "tomato",
+  "module_id": "org.plantcare.tomato",
+  "display_name": "Tomat",
+  "scientific_name": "Solanum lycopersicum",
+  "candidate_conditions": [
+    {
+      "id": "tomato_early_late_blight",
+      "display_name": "Hawar awal/lanjut",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "tomato_bacterial_wilt",
+      "display_name": "Layu bakteri",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "tomato_fusarium_wilt",
+      "display_name": "Layu Fusarium",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "tomato_leaf_curl_virus",
+      "display_name": "Virus keriting daun",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "tomato_fruit_borer",
+      "display_name": "Ulat buah",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "tomato_whitefly",
+      "display_name": "Kutu kebul",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "tomato_nutrient_screening",
+      "display_name": "Skrining dugaan gangguan N/K/Ca",
+      "type": "field_screening",
+      "status": "candidate_unverified"
+    }
+  ],
+  "template_version": 1,
+  "diagnosis_status": "model_unavailable",
+  "model_status": "model_unavailable",
+  "dataset_status": "not_available",
+  "supported_features": [
+    "guides"
+  ],
+  "required_guide_categories": [
+    "disease",
+    "nutrition",
+    "dailyCare",
+    "growthRecovery",
+    "prevention"
+  ],
+  "content_status": "draft_for_expert_review"
+}

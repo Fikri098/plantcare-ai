@@ -1,0 +1,216 @@
+{
+  "items": [
+    {
+      "guide_id": "cassava_disease_observation",
+      "title": "Pengamatan awal gangguan pada singkong",
+      "category": "disease",
+      "summary": "Prosedur observasi awal; tidak menetapkan nama penyakit dari foto.",
+      "description": "Gunakan sumber budidaya singkong yang ditautkan sebagai konteks, lalu minta konfirmasi penyuluh atau ahli sebelum tindakan pengendalian. Gejala visual dapat memiliki lebih dari satu penyebab.",
+      "applicable_growth_stage": "Semua tahap; sesuaikan dengan tahap yang tercatat di lapangan.",
+      "target_conditions": [],
+      "symptoms": [
+        "Catat bagian tanaman yang berubah, pola sebaran, tingkat keparahan, umur tanaman, dan kapan gejala mulai terlihat."
+      ],
+      "causes": [],
+      "materials": [
+        "Kamera",
+        "Catatan tanggal dan lokasi lahan",
+        "Panduan resmi setempat"
+      ],
+      "steps": [
+        "Foto tanaman utuh dan bagian bergejala dalam pencahayaan baik.",
+        "Bandingkan tanaman bergejala dengan tanaman sehat di petak yang sama.",
+        "Catat kondisi air, cuaca, praktik budidaya terakhir, dan penyebaran gejala.",
+        "Sampaikan catatan kepada penyuluh atau laboratorium/klinik tanaman setempat sebelum memilih tindakan."
+      ],
+      "safety": [
+        "Panduan ini adalah bahan edukasi awal, bukan diagnosis atau pengganti penyuluh/agronom setempat.",
+        "Jangan memilih pestisida atau dosis dari foto. Bila penggunaan pestisida diputuskan oleh petugas berwenang, ikuti label produk terdaftar, APD, masa tunggu panen, dan aturan setempat."
+      ],
+      "prevention": [
+        "Gunakan bahan tanam yang sehat dan praktik budidaya sesuai panduan resmi yang berlaku di wilayah."
+      ],
+      "monitoring_criteria": [
+        "Perubahan gejala dan jumlah tanaman terdampak dicatat dari waktu ke waktu; hasil pemeriksaan ahli dicatat terpisah dari dugaan awal."
+      ],
+      "source_ids": [
+        "source-cassava-bptp-banten-2022"
+      ],
+      "source_status": "unverified",
+      "expert_review_status": "pending",
+      "expert_reviewer": "",
+      "expert_reviewer_role": "",
+      "reviewed_at": "",
+      "last_verified_at": ""
+    },
+    {
+      "guide_id": "cassava_nutrition_basics",
+      "title": "Nutrisi dan kesuburan lahan singkong",
+      "category": "nutrition",
+      "summary": "Keputusan pemupukan perlu data lahan dan rekomendasi setempat; tidak ada dosis universal di draf ini.",
+      "description": "Gunakan panduan budidaya singkong sebagai rujukan awal untuk memeriksa faktor lahan dan tahap tumbuh. Kekurangan hara tidak dapat dipastikan dari satu foto dan dapat menyerupai gangguan lain.",
+      "applicable_growth_stage": "Sebelum tanam dan sepanjang pertumbuhan; rekomendasi bergantung pada lahan, varietas, dan sistem tanam.",
+      "target_conditions": [],
+      "symptoms": [],
+      "causes": [],
+      "materials": [
+        "Hasil uji tanah bila tersedia",
+        "Catatan varietas dan tahap tumbuh",
+        "Rekomendasi pemupukan lokal terkini"
+      ],
+      "steps": [
+        "Catat jenis tanah, riwayat lahan, varietas, dan pola tanam.",
+        "Gunakan uji tanah atau layanan penyuluhan untuk menilai kebutuhan hara.",
+        "Pilih jenis dan dosis pupuk hanya dari rekomendasi resmi yang sesuai lokasi dan tahap tumbuh.",
+        "Catat waktu serta jumlah input yang benar-benar digunakan dan pantau respons tanaman."
+      ],
+      "safety": [
+        "Jangan menambah pupuk atau mencampur produk hanya berdasarkan dugaan visual.",
+        "Ikuti petunjuk produk dan hindari limpasan pupuk ke badan air."
+      ],
+      "prevention": [
+        "Pertahankan pencatatan pemupukan dan gunakan rekomendasi berbasis kondisi lahan."
+      ],
+      "monitoring_criteria": [
+        "Catatan uji tanah, input, tahap tumbuh, dan respons tanaman tersedia untuk ditinjau penyuluh."
+      ],
+      "source_ids": [
+        "source-cassava-bptp-banten-2022"
+      ],
+      "source_status": "unverified",
+      "expert_review_status": "pending",
+      "expert_reviewer": "",
+      "expert_reviewer_role": "",
+      "reviewed_at": "",
+      "last_verified_at": ""
+    },
+    {
+      "guide_id": "cassava_routine_care",
+      "title": "Perawatan rutin singkong",
+      "category": "dailyCare",
+      "summary": "Gunakan bahan tanam dan praktik lapangan yang sesuai panduan varietas serta wilayah.",
+      "description": "Rangka kerja perawatan singkong ini merujuk pada publikasi budidaya yang ditautkan, tetapi belum menggantikan SOP spesifik varietas, musim, dan lokasi.",
+      "applicable_growth_stage": "Persiapan lahan hingga panen; rincian tahap harus disesuaikan dengan SOP lokal.",
+      "target_conditions": [],
+      "symptoms": [],
+      "causes": [],
+      "materials": [
+        "Bahan tanam bermutu sesuai sistem produksi",
+        "Catatan lahan dan kegiatan budidaya"
+      ],
+      "steps": [
+        "Pastikan bahan tanam dan varietas sesuai tujuan serta rekomendasi setempat.",
+        "Siapkan lahan dan tata air mengikuti kondisi lahan serta panduan lokal.",
+        "Lakukan pemeliharaan dan pengendalian gulma sesuai SOP komoditas.",
+        "Catat kegiatan, pertumbuhan, dan kendala yang muncul untuk evaluasi."
+      ],
+      "safety": [
+        "Gunakan alat pelindung yang sesuai saat bekerja dan simpan input pertanian dengan aman.",
+        "Jangan menerapkan jarak tanam, pupuk, atau bahan kimia generik dari modul ini tanpa validasi lokal."
+      ],
+      "prevention": [
+        "Mulai dari bahan tanam sehat, kebersihan alat, dan pencatatan kegiatan."
+      ],
+      "monitoring_criteria": [
+        "Tahap tumbuh, kondisi air, gulma, serta kejadian OPT dicatat secara berkala."
+      ],
+      "source_ids": [
+        "source-cassava-bptp-banten-2022"
+      ],
+      "source_status": "unverified",
+      "expert_review_status": "pending",
+      "expert_reviewer": "",
+      "expert_reviewer_role": "",
+      "reviewed_at": "",
+      "last_verified_at": ""
+    },
+    {
+      "guide_id": "cassava_recovery_assessment",
+      "title": "Penilaian pemulihan tanaman singkong",
+      "category": "growthRecovery",
+      "summary": "Pulihkan kondisi setelah penyebab gangguan diperiksa; hindari perlakuan serentak tanpa diagnosis.",
+      "description": "Tanaman singkong yang tampak tertekan perlu diperiksa untuk membedakan masalah air, lahan, hama, penyakit, atau kerusakan mekanis. Draf ini tidak menetapkan perlakuan pemulihan khusus.",
+      "applicable_growth_stage": "Saat tanaman menunjukkan stres atau pertumbuhan terhambat.",
+      "target_conditions": [],
+      "symptoms": [
+        "Catat perubahan pertumbuhan dan kondisi bagian tanaman yang masih hidup."
+      ],
+      "causes": [],
+      "materials": [
+        "Catatan pengamatan",
+        "Panduan budidaya komoditas",
+        "Kontak penyuluh setempat"
+      ],
+      "steps": [
+        "Dokumentasikan gejala dan kegiatan budidaya terakhir.",
+        "Periksa kondisi air, drainase, dan kerusakan fisik tanpa mengubah banyak faktor sekaligus.",
+        "Minta bantuan penyuluh untuk mengonfirmasi penyebab sebelum tindakan korektif.",
+        "Lakukan hanya tindakan yang telah disetujui untuk lokasi dan komoditas; catat hasilnya."
+      ],
+      "safety": [
+        "Panduan ini adalah bahan edukasi awal, bukan diagnosis atau pengganti penyuluh/agronom setempat.",
+        "Jangan memilih pestisida atau dosis dari foto. Bila penggunaan pestisida diputuskan oleh petugas berwenang, ikuti label produk terdaftar, APD, masa tunggu panen, dan aturan setempat."
+      ],
+      "prevention": [
+        "Simpan catatan lahan dan perubahan perlakuan untuk menghindari pengulangan tindakan yang tidak efektif."
+      ],
+      "monitoring_criteria": [
+        "Perkembangan tanaman dan perluasan gejala dibandingkan dengan catatan awal; evaluasi lanjutan dilakukan bersama petugas."
+      ],
+      "source_ids": [
+        "source-cassava-bptp-banten-2022"
+      ],
+      "source_status": "unverified",
+      "expert_review_status": "pending",
+      "expert_reviewer": "",
+      "expert_reviewer_role": "",
+      "reviewed_at": "",
+      "last_verified_at": ""
+    },
+    {
+      "guide_id": "cassava_prevention_monitoring",
+      "title": "Pencegahan dan pemantauan OPT singkong",
+      "category": "prevention",
+      "summary": "Utamakan pemantauan, bahan tanam sehat, dan pengendalian terpadu yang sesuai rekomendasi lokal.",
+      "description": "Gunakan pemantauan rutin pada singkong untuk menemukan perubahan lebih awal. Pilihan pencegahan harus disesuaikan dengan OPT yang terkonfirmasi, agroekosistem, dan panduan terbaru.",
+      "applicable_growth_stage": "Semua tahap budidaya.",
+      "target_conditions": [],
+      "symptoms": [],
+      "causes": [],
+      "materials": [
+        "Bahan tanam sehat",
+        "Catatan pemantauan",
+        "Kontak penyuluh/klinik tanaman setempat"
+      ],
+      "steps": [
+        "Periksa tanaman dan petak secara teratur; catat lokasi serta luas kejadian.",
+        "Jaga kebersihan alat dan kelola sisa tanaman sesuai arahan setempat.",
+        "Gunakan praktik budidaya dan pengendalian hayati hanya bila sesuai rekomendasi komoditas.",
+        "Pertimbangkan pengendalian kimia hanya setelah OPT dan kebutuhan tindakan dikonfirmasi petugas serta produk terdaftar untuk penggunaan tersebut."
+      ],
+      "safety": [
+        "Panduan ini adalah bahan edukasi awal, bukan diagnosis atau pengganti penyuluh/agronom setempat.",
+        "Jangan memilih pestisida atau dosis dari foto. Bila penggunaan pestisida diputuskan oleh petugas berwenang, ikuti label produk terdaftar, APD, masa tunggu panen, dan aturan setempat."
+      ],
+      "prevention": [
+        "Gabungkan pencegahan budidaya, pemantauan, dan tindakan terarah; jangan mengandalkan penyemprotan rutin sebagai satu-satunya cara."
+      ],
+      "monitoring_criteria": [
+        "Temuan, tindakan, alasan tindakan, dan hasil tindak lanjut terdokumentasi."
+      ],
+      "source_ids": [
+        "source-cassava-bptp-banten-2022"
+      ],
+      "source_status": "unverified",
+      "expert_review_status": "pending",
+      "expert_reviewer": "",
+      "expert_reviewer_role": "",
+      "reviewed_at": "",
+      "last_verified_at": ""
+    }
+  ],
+  "metadata": {
+    "content_status": "draft_for_expert_review",
+    "source_status": "metadata_checked_full_text_pending"
+  }
+}

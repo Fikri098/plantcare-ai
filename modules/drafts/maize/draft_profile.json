@@ -1,0 +1,65 @@
+{
+  "plant_id": "maize",
+  "module_id": "org.plantcare.maize",
+  "display_name": "Jagung",
+  "scientific_name": "Zea mays",
+  "candidate_conditions": [
+    {
+      "id": "maize_downy_mildew",
+      "display_name": "Bulai",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "maize_leaf_blight",
+      "display_name": "Hawar daun",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "maize_rust",
+      "display_name": "Karat daun",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "maize_stalk_rot",
+      "display_name": "Busuk batang",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "maize_fall_armyworm",
+      "display_name": "Ulat grayak",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "maize_stem_borer",
+      "display_name": "Penggerek batang",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "maize_nutrient_screening",
+      "display_name": "Skrining dugaan gangguan N/K",
+      "type": "field_screening",
+      "status": "candidate_unverified"
+    }
+  ],
+  "template_version": 1,
+  "diagnosis_status": "model_unavailable",
+  "model_status": "model_unavailable",
+  "dataset_status": "not_available",
+  "supported_features": [
+    "guides"
+  ],
+  "required_guide_categories": [
+    "disease",
+    "nutrition",
+    "dailyCare",
+    "growthRecovery",
+    "prevention"
+  ],
+  "content_status": "draft_for_expert_review"
+}

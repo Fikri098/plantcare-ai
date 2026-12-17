@@ -1,0 +1,156 @@
+{
+  "template_version": 1,
+  "sources": {
+    "items": [],
+    "metadata": {
+      "content_status": "draft",
+      "source_status": "unverified"
+    }
+  },
+  "diseases": {
+    "items": [],
+    "metadata": {
+      "content_status": "draft",
+      "source_status": "unverified"
+    }
+  },
+  "guides": {
+    "items": [
+      {
+        "guide_id": "{{plant_id}}_disease_guide",
+        "title": "[TODO] Panduan pengelolaan penyakit",
+        "category": "disease",
+        "summary": "",
+        "description": "",
+        "applicable_growth_stage": "",
+        "target_conditions": [],
+        "symptoms": [],
+        "causes": [],
+        "materials": [],
+        "steps": [],
+        "safety": [],
+        "prevention": [],
+        "monitoring_criteria": [],
+        "source_ids": [],
+        "source_status": "unverified",
+        "expert_review_status": "pending",
+        "expert_reviewer": "",
+        "expert_reviewer_role": "",
+        "reviewed_at": ""
+      },
+      {
+        "guide_id": "{{plant_id}}_nutrition_guide",
+        "title": "[TODO] Panduan nutrisi",
+        "category": "nutrition",
+        "summary": "",
+        "description": "",
+        "applicable_growth_stage": "",
+        "target_conditions": [],
+        "symptoms": [],
+        "causes": [],
+        "materials": [],
+        "steps": [],
+        "safety": [],
+        "prevention": [],
+        "monitoring_criteria": [],
+        "source_ids": [],
+        "source_status": "unverified",
+        "expert_review_status": "pending",
+        "expert_reviewer": "",
+        "expert_reviewer_role": "",
+        "reviewed_at": ""
+      },
+      {
+        "guide_id": "{{plant_id}}_daily_care_guide",
+        "title": "[TODO] Panduan perawatan rutin",
+        "category": "dailyCare",
+        "summary": "",
+        "description": "",
+        "applicable_growth_stage": "",
+        "target_conditions": [],
+        "symptoms": [],
+        "causes": [],
+        "materials": [],
+        "steps": [],
+        "safety": [],
+        "prevention": [],
+        "monitoring_criteria": [],
+        "source_ids": [],
+        "source_status": "unverified",
+        "expert_review_status": "pending",
+        "expert_reviewer": "",
+        "expert_reviewer_role": "",
+        "reviewed_at": ""
+      },
+      {
+        "guide_id": "{{plant_id}}_growth_recovery_guide",
+        "title": "[TODO] Panduan tahap tumbuh dan pemulihan",
+        "category": "growthRecovery",
+        "summary": "",
+        "description": "",
+        "applicable_growth_stage": "",
+        "target_conditions": [],
+        "symptoms": [],
+        "causes": [],
+        "materials": [],
+        "steps": [],
+        "safety": [],
+        "prevention": [],
+        "monitoring_criteria": [],
+        "source_ids": [],
+        "source_status": "unverified",
+        "expert_review_status": "pending",
+        "expert_reviewer": "",
+        "expert_reviewer_role": "",
+        "reviewed_at": ""
+      },
+      {
+        "guide_id": "{{plant_id}}_prevention_guide",
+        "title": "[TODO] Panduan pencegahan dan pemantauan",
+        "category": "prevention",
+        "summary": "",
+        "description": "",
+        "applicable_growth_stage": "",
+        "target_conditions": [],
+        "symptoms": [],
+        "causes": [],
+        "materials": [],
+        "steps": [],
+        "safety": [],
+        "prevention": [],
+        "monitoring_criteria": [],
+        "source_ids": [],
+        "source_status": "unverified",
+        "expert_review_status": "pending",
+        "expert_reviewer": "",
+        "expert_reviewer_role": "",
+        "reviewed_at": ""
+      }
+    ],
+    "metadata": {
+      "content_status": "draft",
+      "source_status": "unverified"
+    }
+  },
+  "treatment_guides": {
+    "items": [],
+    "metadata": {
+      "content_status": "draft",
+      "source_status": "unverified"
+    }
+  },
+  "prevention_guides": {
+    "items": [],
+    "metadata": {
+      "content_status": "draft",
+      "source_status": "unverified"
+    }
+  },
+  "interactive_flows": {
+    "items": [],
+    "metadata": {
+      "content_status": "draft",
+      "source_status": "unverified"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "plant_id": "soybean",
+  "module_id": "org.plantcare.soybean",
+  "display_name": "Kedelai",
+  "scientific_name": "Glycine max",
+  "candidate_conditions": [
+    {
+      "id": "soybean_rust",
+      "display_name": "Karat",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "soybean_leaf_spot",
+      "display_name": "Bercak daun",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "soybean_bacterial_pustule",
+      "display_name": "Pustul bakteri",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "soybean_mosaic",
+      "display_name": "Mosaik",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "soybean_pod_borer",
+      "display_name": "Penggerek/pemakan polong",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "soybean_stink_bug",
+      "display_name": "Kepik",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "soybean_nutrient_screening",
+      "display_name": "Skrining dugaan gangguan hara",
+      "type": "field_screening",
+      "status": "candidate_unverified"
+    }
+  ],
+  "template_version": 1,
+  "diagnosis_status": "model_unavailable",
+  "model_status": "model_unavailable",
+  "dataset_status": "not_available",
+  "supported_features": [
+    "guides"
+  ],
+  "required_guide_categories": [
+    "disease",
+    "nutrition",
+    "dailyCare",
+    "growthRecovery",
+    "prevention"
+  ],
+  "content_status": "draft_for_expert_review"
+}

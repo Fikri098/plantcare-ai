@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "sandbox_roots": [
+      "ml_data/",
+      "assets_sandbox/"
+    ],
+    "android_source_roots": [
+      "android/app/src"
+    ],
+    "image_extensions": [
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".webp",
+      ".bmp",
+      ".tif",
+      ".tiff",
+      ".heic",
+      ".avif",
+      ".svg"
+    ]
+  },
+  "assets": [
+    {
+      "asset_id": "plantvillage-zenodo-license-conflict",
+      "local_path": null,
+      "upstream_url": "https://github.com/spMohanty/PlantVillage-Dataset",
+      "retrieved_from_url": "https://zenodo.org/records/1204914",
+      "source_version": "Zenodo record 1204914; version not verified",
+      "declared_license": "CC BY-SA 3.0 US (description) / CC BY 4.0 (structured metadata)",
+      "audit_status": "CONFLICTING_LICENSE_METADATA",
+      "eligibility_status": "QUARANTINED_CONFLICT",
+      "apk_bundled": false,
+      "attribution_required": true,
+      "attribution_text": "Unresolved license conflict; do not use or distribute.",
+      "sha256": null,
+      "approval_review": null,
+      "notes": "Original repository has no license declaration. Keep out of APK and any automatic download or ingestion path."
+    },
+    {
+      "asset_id": "rice-iot-rice-mobilenet-staged",
+      "local_path": "ml_data/rice/source_archives/iot-rice-mobilenet-v1.0.0.zip",
+      "upstream_url": "https://doi.org/10.5281/zenodo.21140529",
+      "retrieved_from_url": "https://zenodo.org/records/21140529",
+      "source_version": "v1.0.0",
+      "declared_license": "CC BY 4.0",
+      "audit_status": "SOURCE_CLAIM_ONLY_PROVENANCE_NOT_INDEPENDENTLY_AUDITED",
+      "eligibility_status": "CONDITIONAL_REVIEW",
+      "apk_bundled": false,
+      "attribution_required": true,
+      "attribution_text": "IoT-RiceMobileNet source attribution pending final review.",
+      "sha256": "a98b01408f6162d1b49d6d372561c9586536a97e849aede33c7675cfbec90fb2",
+      "approval_review": null,
+      "notes": "Exploratory Bangladesh data only; archived outside Flutter asset paths in ml_data/."
+    },
+    {
+      "asset_id": "ipb-chili-yellow-leaf-zenodo",
+      "local_path": null,
+      "upstream_url": "https://doi.org/10.5281/zenodo.23322122",
+      "retrieved_from_url": "https://zenodo.org/records/23322122",
+      "source_version": "Zenodo record 23322122; record version not independently checked",
+      "declared_license": "CC BY 4.0",
+      "audit_status": "SOURCE_CLAIM_ONLY_IMAGE_RIGHTS_AND_LABELS_NEED_REVIEW",
+      "eligibility_status": "CONDITIONAL_REVIEW",
+      "apk_bundled": false,
+      "attribution_required": true,
+      "attribution_text": "Creator citation and attribution text must be confirmed from the source record.",
+      "sha256": null,
+      "approval_review": null,
+      "notes": "Indonesian field-video dataset; 6566 frames from 10 plants. Lab protocol, image-level provenance, and independent-plant generalization need review."
+    },
+    {
+      "asset_id": "riceleaf-06-2777-mendeley",
+      "local_path": null,
+      "upstream_url": "https://doi.org/10.17632/4sdw6gstgs.1",
+      "retrieved_from_url": "https://data.mendeley.com/datasets/4sdw6gstgs/1",
+      "source_version": "Mendeley Data version 1",
+      "declared_license": "CC BY 4.0",
+      "audit_status": "SOURCE_CLAIM_ONLY_COLLECTION_AND_LABEL_METHOD_PENDING",
+      "eligibility_status": "CONDITIONAL_REVIEW",
+      "apk_bundled": false,
+      "attribution_required": true,
+      "attribution_text": "Creator citation and attribution text must be confirmed from the source record.",
+      "sha256": null,
+      "approval_review": null,
+      "notes": "Bangladesh rice images; verify collection method, label protocol, and expert review before use."
+    },
+    {
+      "asset_id": "barak-valley-tomato-zenodo",
+      "local_path": null,
+      "upstream_url": "https://doi.org/10.5281/zenodo.23969985",
+      "retrieved_from_url": "https://zenodo.org/records/23969985",
+      "source_version": "Zenodo record 23969985; version not independently checked",
+      "declared_license": "CC BY 4.0",
+      "audit_status": "SOURCE_CLAIM_ONLY_PROVENANCE_PENDING",
+      "eligibility_status": "CONDITIONAL_REVIEW",
+      "apk_bundled": false,
+      "attribution_required": true,
+      "attribution_text": "Creator citation and attribution text must be confirmed from the source record.",
+      "sha256": null,
+      "approval_review": null,
+      "notes": "India field images; source record reports plant-pathologist label review. Not an Indonesian holdout."
+    },
+    {
+      "asset_id": "auburn-soybean-asdid-dryad",
+      "local_path": null,
+      "upstream_url": "https://doi.org/10.5061/dryad.41ns1rnj3",
+      "retrieved_from_url": "https://datadryad.org/dataset/doi:10.5061/dryad.41ns1rnj3",
+      "source_version": "Dryad dataset; version not independently checked",
+      "declared_license": "CC0",
+      "audit_status": "SOURCE_CLAIM_ONLY_LABEL_REVIEW_PENDING",
+      "eligibility_status": "CONDITIONAL_REVIEW",
+      "apk_bundled": false,
+      "attribution_required": false,
+      "attribution_text": "",
+      "sha256": null,
+      "approval_review": null,
+      "notes": "Alabama soybean images; inspect label protocol, provenance, and archive before considering training use."
+    },
+    {
+      "asset_id": "maize-southern-leaf-blight-severity-dryad",
+      "local_path": null,
+      "upstream_url": "https://doi.org/10.5061/dryad.tht76hffg",
+      "retrieved_from_url": "https://datadryad.org/dataset/doi:10.5061/dryad.tht76hffg",
+      "source_version": "Dryad dataset; version not independently checked",
+      "declared_license": "CC0",
+      "audit_status": "SOURCE_CLAIM_ONLY_TASK_AND_PROVENANCE_REVIEW_PENDING",
+      "eligibility_status": "CONDITIONAL_REVIEW",
+      "apk_bundled": false,
+      "attribution_required": false,
+      "attribution_text": "",
+      "sha256": null,
+      "approval_review": null,
+      "notes": "UAV plot images for severity scoring, not close-up leaf classification."
+    },
+    {
+      "asset_id": "tanzania-maize-zenodo",
+      "local_path": null,
+      "upstream_url": "https://doi.org/10.5281/zenodo.15685236",
+      "retrieved_from_url": "https://zenodo.org/records/15685236",
+      "source_version": "Zenodo record 15685236; version not independently checked",
+      "declared_license": "CC BY 4.0",
+      "audit_status": "SOURCE_CLAIM_ONLY_IMAGE_RIGHTS_PENDING",
+      "eligibility_status": "CONDITIONAL_REVIEW",
+      "apk_bundled": false,
+      "attribution_required": true,
+      "attribution_text": "Creator citation and attribution text must be confirmed from the source record.",
+      "sha256": null,
+      "approval_review": null,
+      "notes": "Large archive; verify image provenance and depositor authority before any download or use."
+    },
+    {
+      "asset_id": "kaggle-chili-internet-images-rejected",
+      "local_path": null,
+      "upstream_url": "https://www.kaggle.com/datasets/arniyusfin/chili-leaf-disease-image-dataset",
+      "retrieved_from_url": "https://www.kaggle.com/datasets/arniyusfin/chili-leaf-disease-image-dataset",
+      "source_version": "Kaggle listing; version not provided",
+      "declared_license": "CC BY-SA 4.0 listing claim; uploader reported no image-use permission",
+      "audit_status": "UPLOADER_CONFIRMED_NO_PERMISSION",
+      "eligibility_status": "REJECTED_DISALLOWED",
+      "apk_bundled": false,
+      "attribution_required": true,
+      "attribution_text": "Rejected; do not download, train, redistribute, or package.",
+      "sha256": null,
+      "approval_review": null,
+      "notes": "Uploader said photos came from websites and no permission was held."
+    },
+    {
+      "asset_id": "kaggle-maize-internet-images-rejected",
+      "local_path": null,
+      "upstream_url": "https://www.kaggle.com/datasets/fourthgemini/dataset-maize-leaf-disease",
+      "retrieved_from_url": "https://www.kaggle.com/datasets/fourthgemini/dataset-maize-leaf-disease",
+      "source_version": "Kaggle listing; version not provided",
+      "declared_license": "MIT listing claim; uploader reported no image-use permission",
+      "audit_status": "UPLOADER_CONFIRMED_NO_PERMISSION",
+      "eligibility_status": "REJECTED_DISALLOWED",
+      "apk_bundled": false,
+      "attribution_required": true,
+      "attribution_text": "Rejected; do not download, train, redistribute, or package.",
+      "sha256": null,
+      "approval_review": null,
+      "notes": "Uploader said photos came from the internet and no MIT license or image-use permission was held."
+    },
+    {
+      "asset_id": "android-launcher-icon-hdpi",
+      "local_path": "android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "upstream_url": null,
+      "retrieved_from_url": null,
+      "source_version": "PlantCare AI original geometric artwork; generated by tool/generate_launcher_icons.dart",
+      "declared_license": "Original project artwork; no third-party artwork or license used; owner review pending",
+      "audit_status": "OWNER_ATTESTED_ORIGINAL_ARTWORK",
+      "eligibility_status": "APPROVED_FOR_APK",
+      "apk_bundled": true,
+      "attribution_required": false,
+      "attribution_text": "",
+      "sha256": "fa48faa4a55eb9aeda056ec563271327ce2a3070ebe242e545078b43160652a0",
+      "approval_review": {
+        "reviewer": "Project owner (explicit user confirmation)",
+        "reviewed_at": "2026-12-17",
+        "rights_basis": "Project owner confirms the project has rights to use and distribute this original generated artwork in the APK; no third-party artwork is included.",
+        "owner_attestation": "Owner approved the icon design and confirmed rights for APK use and distribution in this session.",
+        "evidence_refs": [
+          "tool/generate_launcher_icons.dart",
+          "android/app/src/main/res/mipmap-hdpi/ic_launcher.png"
+        ]
+      },
+      "notes": "Original vector-like geometry drawn by the project's generator. No external images, logos, or downloads are used. Awaiting manual owner/reviewer approval."
+    },
+    {
+      "asset_id": "android-launcher-icon-mdpi",
+      "local_path": "android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "upstream_url": null,
+      "retrieved_from_url": null,
+      "source_version": "PlantCare AI original geometric artwork; generated by tool/generate_launcher_icons.dart",
+      "declared_license": "Original project artwork; no third-party artwork or license used; owner review pending",
+      "audit_status": "OWNER_ATTESTED_ORIGINAL_ARTWORK",
+      "eligibility_status": "APPROVED_FOR_APK",
+      "apk_bundled": true,
+      "attribution_required": false,
+      "attribution_text": "",
+      "sha256": "42b026918cc44280226bd41f554517ceb3e97499c296bb631ede89ddcf016393",
+      "approval_review": {
+        "reviewer": "Project owner (explicit user confirmation)",
+        "reviewed_at": "2026-12-17",
+        "rights_basis": "Project owner confirms the project has rights to use and distribute this original generated artwork in the APK; no third-party artwork is included.",
+        "owner_attestation": "Owner approved the icon design and confirmed rights for APK use and distribution in this session.",
+        "evidence_refs": [
+          "tool/generate_launcher_icons.dart",
+          "android/app/src/main/res/mipmap-mdpi/ic_launcher.png"
+        ]
+      },
+      "notes": "Original vector-like geometry drawn by the project's generator. No external images, logos, or downloads are used. Awaiting manual owner/reviewer approval."
+    },
+    {
+      "asset_id": "android-launcher-icon-xhdpi",
+      "local_path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "upstream_url": null,
+      "retrieved_from_url": null,
+      "source_version": "PlantCare AI original geometric artwork; generated by tool/generate_launcher_icons.dart",
+      "declared_license": "Original project artwork; no third-party artwork or license used; owner review pending",
+      "audit_status": "OWNER_ATTESTED_ORIGINAL_ARTWORK",
+      "eligibility_status": "APPROVED_FOR_APK",
+      "apk_bundled": true,
+      "attribution_required": false,
+      "attribution_text": "",
+      "sha256": "6152f573197111271156ce989235868d530551a5e8a16dfde14438f040d82e95",
+      "approval_review": {
+        "reviewer": "Project owner (explicit user confirmation)",
+        "reviewed_at": "2026-12-17",
+        "rights_basis": "Project owner confirms the project has rights to use and distribute this original generated artwork in the APK; no third-party artwork is included.",
+        "owner_attestation": "Owner approved the icon design and confirmed rights for APK use and distribution in this session.",
+        "evidence_refs": [
+          "tool/generate_launcher_icons.dart",
+          "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png"
+        ]
+      },
+      "notes": "Original vector-like geometry drawn by the project's generator. No external images, logos, or downloads are used. Awaiting manual owner/reviewer approval."
+    },
+    {
+      "asset_id": "android-launcher-icon-xxhdpi",
+      "local_path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "upstream_url": null,
+      "retrieved_from_url": null,
+      "source_version": "PlantCare AI original geometric artwork; generated by tool/generate_launcher_icons.dart",
+      "declared_license": "Original project artwork; no third-party artwork or license used; owner review pending",
+      "audit_status": "OWNER_ATTESTED_ORIGINAL_ARTWORK",
+      "eligibility_status": "APPROVED_FOR_APK",
+      "apk_bundled": true,
+      "attribution_required": false,
+      "attribution_text": "",
+      "sha256": "62177510bdefa5849aa6a521d324f5903a7d46b7bff21575beefc85d21e6d0ae",
+      "approval_review": {
+        "reviewer": "Project owner (explicit user confirmation)",
+        "reviewed_at": "2026-12-17",
+        "rights_basis": "Project owner confirms the project has rights to use and distribute this original generated artwork in the APK; no third-party artwork is included.",
+        "owner_attestation": "Owner approved the icon design and confirmed rights for APK use and distribution in this session.",
+        "evidence_refs": [
+          "tool/generate_launcher_icons.dart",
+          "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png"
+        ]
+      },
+      "notes": "Original vector-like geometry drawn by the project's generator. No external images, logos, or downloads are used. Awaiting manual owner/reviewer approval."
+    },
+    {
+      "asset_id": "android-launcher-icon-xxxhdpi",
+      "local_path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "upstream_url": null,
+      "retrieved_from_url": null,
+      "source_version": "PlantCare AI original geometric artwork; generated by tool/generate_launcher_icons.dart",
+      "declared_license": "Original project artwork; no third-party artwork or license used; owner review pending",
+      "audit_status": "OWNER_ATTESTED_ORIGINAL_ARTWORK",
+      "eligibility_status": "APPROVED_FOR_APK",
+      "apk_bundled": true,
+      "attribution_required": false,
+      "attribution_text": "",
+      "sha256": "1e12e02829fcbd76d6a1825c53a8d328559e16e8e5f1df06ea68369a237fc299",
+      "approval_review": {
+        "reviewer": "Project owner (explicit user confirmation)",
+        "reviewed_at": "2026-12-17",
+        "rights_basis": "Project owner confirms the project has rights to use and distribute this original generated artwork in the APK; no third-party artwork is included.",
+        "owner_attestation": "Owner approved the icon design and confirmed rights for APK use and distribution in this session.",
+        "evidence_refs": [
+          "tool/generate_launcher_icons.dart",
+          "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+        ]
+      },
+      "notes": "Original vector-like geometry drawn by the project's generator. No external images, logos, or downloads are used. Awaiting manual owner/reviewer approval."
+    }
+  ]
+}

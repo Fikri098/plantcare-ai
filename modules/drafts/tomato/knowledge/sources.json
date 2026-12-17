@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "source-chili-tomato-bptp-jabar-2014",
+      "title": "Petunjuk Teknis Pengendalian Hama dan Penyakit Utama Tanaman Cabai Merah dan Tomat",
+      "organization": "BPTP Jawa Barat",
+      "url": "https://repository.pertanian.go.id/handle/123456789/14046",
+      "publication_date": "2014",
+      "authors": [
+        "Bebet Nurbaeti",
+        "Susi Mindarti"
+      ],
+      "scope_note": "Petunjuk teknis PHT untuk cabai merah dan tomat; abstrak menekankan tanaman sehat, pemanfaatan musuh alami, pemantauan, dan penggunaan pestisida sesuai ambang pengendalian.",
+      "limitations": "Terbitan 2014 dan berlingkup Jawa Barat; ambang, pestisida terdaftar, varietas, dan anjuran wilayah perlu diperbarui serta diperiksa ahli.",
+      "evidence_level": "official_government_publication",
+      "record_checked_at": "2026-12-15",
+      "source_status": "metadata_checked_full_text_pending",
+      "last_verified_at": ""
+    }
+  ],
+  "metadata": {
+    "content_status": "draft_for_expert_review",
+    "source_status": "metadata_checked_full_text_pending"
+  }
+}

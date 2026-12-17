@@ -1,0 +1,65 @@
+{
+  "plant_id": "cassava",
+  "module_id": "org.plantcare.cassava",
+  "display_name": "Singkong",
+  "scientific_name": "Manihot esculenta",
+  "candidate_conditions": [
+    {
+      "id": "cassava_mosaic",
+      "display_name": "Penyakit mosaik",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "cassava_bacterial_blight",
+      "display_name": "Hawar bakteri",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "cassava_anthracnose",
+      "display_name": "Antraknosa",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "cassava_root_rot",
+      "display_name": "Busuk akar/umbi",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "cassava_mealybug",
+      "display_name": "Kutu putih",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "cassava_red_mite",
+      "display_name": "Tungau merah",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "cassava_nutrient_screening",
+      "display_name": "Skrining dugaan gangguan N/K",
+      "type": "field_screening",
+      "status": "candidate_unverified"
+    }
+  ],
+  "template_version": 1,
+  "diagnosis_status": "model_unavailable",
+  "model_status": "model_unavailable",
+  "dataset_status": "not_available",
+  "supported_features": [
+    "guides"
+  ],
+  "required_guide_categories": [
+    "disease",
+    "nutrition",
+    "dailyCare",
+    "growthRecovery",
+    "prevention"
+  ],
+  "content_status": "draft_for_expert_review"
+}

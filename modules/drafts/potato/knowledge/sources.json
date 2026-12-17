@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "source-potato-kementan-2016",
+      "title": "Teknologi Budidaya Kentang (Solanum tuberosum L.)",
+      "organization": "Direktorat Sayuran dan Tanaman Obat, Kementerian Pertanian",
+      "url": "https://repository.pertanian.go.id/handle/123456789/14590",
+      "publication_date": "2016",
+      "authors": [
+        "Direktorat Sayuran dan Tanaman Obat"
+      ],
+      "scope_note": "Leaflet tentang pemilihan lahan dan bibit, penanaman, pemeliharaan, dan panen kentang.",
+      "limitations": "Bukan sumber diagnosis penyakit; kondisi dataran, varietas, benih, dan rekomendasi lokal perlu diverifikasi.",
+      "evidence_level": "official_government_publication",
+      "record_checked_at": "2026-12-15",
+      "source_status": "metadata_checked_full_text_pending",
+      "last_verified_at": ""
+    }
+  ],
+  "metadata": {
+    "content_status": "draft_for_expert_review",
+    "source_status": "metadata_checked_full_text_pending"
+  }
+}

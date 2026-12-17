@@ -1,0 +1,65 @@
+{
+  "plant_id": "shallot",
+  "module_id": "org.plantcare.shallot",
+  "display_name": "Bawang merah",
+  "scientific_name": "Allium cepa var. aggregatum",
+  "candidate_conditions": [
+    {
+      "id": "shallot_purple_blotch",
+      "display_name": "Bercak ungu",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "shallot_downy_mildew",
+      "display_name": "Embun bulu",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "shallot_basal_rot",
+      "display_name": "Busuk pangkal",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "shallot_twister",
+      "display_name": "Mati pucuk/twister",
+      "type": "disease",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "shallot_thrips",
+      "display_name": "Trips",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "shallot_caterpillar",
+      "display_name": "Ulat",
+      "type": "pest",
+      "status": "candidate_unverified"
+    },
+    {
+      "id": "shallot_nutrient_screening",
+      "display_name": "Skrining dugaan gangguan N/K",
+      "type": "field_screening",
+      "status": "candidate_unverified"
+    }
+  ],
+  "template_version": 1,
+  "diagnosis_status": "model_unavailable",
+  "model_status": "model_unavailable",
+  "dataset_status": "not_available",
+  "supported_features": [
+    "guides"
+  ],
+  "required_guide_categories": [
+    "disease",
+    "nutrition",
+    "dailyCare",
+    "growthRecovery",
+    "prevention"
+  ],
+  "content_status": "draft_for_expert_review"
+}

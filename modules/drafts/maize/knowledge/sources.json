@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "source-maize-bptp-kalsel-2015",
+      "title": "Budidaya Tanaman Jagung",
+      "organization": "BPTP Kalimantan Selatan",
+      "url": "https://repository.pertanian.go.id/handle/123456789/10008",
+      "publication_date": "2015-07",
+      "authors": [
+        "BPTP Kalsel"
+      ],
+      "scope_note": "Leaflet ringkas mengenai varietas, kesuburan tanah, air, dan pengendalian OPT. Metadata saja yang diperiksa; cakupan penyakit dan rekomendasi lokal belum ditinjau dari naskah lengkap.",
+      "limitations": "Sumber regional dan ringkas; bukan dasar dosis pupuk, diagnosis penyakit, atau rekomendasi pestisida nasional.",
+      "evidence_level": "official_government_publication",
+      "record_checked_at": "2026-12-15",
+      "source_status": "metadata_checked_full_text_pending",
+      "last_verified_at": ""
+    }
+  ],
+  "metadata": {
+    "content_status": "draft_for_expert_review",
+    "source_status": "metadata_checked_full_text_pending"
+  }
+}

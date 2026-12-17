@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "source-banana-kementan-2020",
+      "title": "Buku Pedoman Budidaya Pisang",
+      "organization": "Direktorat Buah dan Florikultura, Kementerian Pertanian",
+      "url": "https://repository.pertanian.go.id/handle/123456789/20723",
+      "publication_date": "2020",
+      "authors": [
+        "Etty Riana Yuliastuti",
+        "Efa Krisna Dewi",
+        "Rafik Sudiaz",
+        "Tri Erza Apriyadi",
+        "Rokhmi Afifah Baroroh",
+        "Katmo"
+      ],
+      "scope_note": "Pedoman budidaya pisang yang mengacu pada prinsip GAP dan SOP komoditas sesuai kondisi Indonesia.",
+      "limitations": "Praktik perlu disesuaikan dengan kultivar, sistem produksi, dan status OPT setempat; metadata saja yang diperiksa.",
+      "evidence_level": "official_government_publication",
+      "record_checked_at": "2026-12-15",
+      "source_status": "metadata_checked_full_text_pending",
+      "last_verified_at": ""
+    }
+  ],
+  "metadata": {
+    "content_status": "draft_for_expert_review",
+    "source_status": "metadata_checked_full_text_pending"
+  }
+}

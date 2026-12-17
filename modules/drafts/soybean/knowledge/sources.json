@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "source-soybean-pht-kementan-2008",
+      "title": "Pedoman Penerapan Rekomendasi Pengendalian Hama Terpadu (PHT) Tanaman Kedelai di Indonesia",
+      "organization": "Balai Penelitian Tanaman Kacang-kacangan dan Umbi-umbian, Kementerian Pertanian",
+      "url": "https://repository.pertanian.go.id/handle/123456789/25716",
+      "publication_date": "2008-12-13",
+      "authors": [
+        "Yuliantoro Baliadi",
+        "Wedanimbi Tengkano",
+        "Bedjo",
+        "Suharsono",
+        "Subandi"
+      ],
+      "scope_note": "Pedoman PHT kedelai; abstrak merangkum pencegahan, sanitasi, tanam serentak, rotasi, musuh alami, dan keputusan pengendalian berbasis ambang.",
+      "limitations": "Terbitan lama; jenis OPT, ambang, dan opsi pengendalian harus diverifikasi terhadap panduan serta registrasi terkini.",
+      "evidence_level": "official_government_publication",
+      "record_checked_at": "2026-12-15",
+      "source_status": "metadata_checked_full_text_pending",
+      "last_verified_at": ""
+    }
+  ],
+  "metadata": {
+    "content_status": "draft_for_expert_review",
+    "source_status": "metadata_checked_full_text_pending"
+  }
+}

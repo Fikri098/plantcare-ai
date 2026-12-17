@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "source-mango-kementan-2021",
+      "title": "Buku Lapang Budidaya Mangga",
+      "organization": "Direktorat Buah dan Florikultura, Kementerian Pertanian",
+      "url": "https://repository.pertanian.go.id/handle/123456789/12456",
+      "publication_date": "2021",
+      "authors": [
+        "Indrajati",
+        "Saputra",
+        "Siti Rosita",
+        "Lukman",
+        "Dina"
+      ],
+      "scope_note": "Buku lapang yang deskripsinya mencakup persiapan lahan, benih, budidaya, dan pascapanen mangga.",
+      "limitations": "Rekomendasi perlu dicocokkan dengan kultivar, musim, dan wilayah; metadata saja yang diperiksa.",
+      "evidence_level": "official_government_publication",
+      "record_checked_at": "2026-12-15",
+      "source_status": "metadata_checked_full_text_pending",
+      "last_verified_at": ""
+    }
+  ],
+  "metadata": {
+    "content_status": "draft_for_expert_review",
+    "source_status": "metadata_checked_full_text_pending"
+  }
+}
